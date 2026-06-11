@@ -84,6 +84,3 @@ Ignored items include:
 - Persist chat history and match sessions
 - Add authentication and user dashboard
 
-## License
-
-Add your preferred license here (for example, MIT).
