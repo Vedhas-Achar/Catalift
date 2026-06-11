@@ -1,70 +1,89 @@
-# Getting Started with Create React App
+# Catalift Mentor Matcher
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A React web app that helps compare mentee profiles with mentor profiles and surfaces the best mentor matches.
+
+The current version includes:
+- A home screen for mentor/mentee document upload flow (UI scaffold)
+- A results page with top mentor matches and match scores
+- Similar peers section
+- Attribute comparison panel between mentee and top mentor match
+- Visual charts powered by Chart.js
+- A chatbot widget in the app shell
+
+## Tech Stack
+
+- React 19
+- Create React App (react-scripts 5)
+- Chart.js + react-chartjs-2
+- Testing Library + Jest DOM
+
+## Project Structure
+
+```
+catalift-mentor-matcher/
+	public/
+	src/
+		components/
+			AttributeComparison.js
+			Chatbot.js
+			Header.js
+			MentorCard.js
+			PeerCard.js
+			Visualizations.js
+		pages/
+			HomePage.js
+			ResultsPage.js
+		mockData.js
+		App.js
+```
+
+## Getting Started
+
+### 1. Install dependencies
+
+```bash
+npm install
+```
+
+### 2. Run the app locally
+
+```bash
+npm start
+```
+
+Open http://localhost:3000 in your browser.
 
 ## Available Scripts
 
-In the project directory, you can run:
+- `npm start` - Run the app in development mode
+- `npm test` - Launch tests in watch mode
+- `npm run build` - Create a production build in the build/ folder
+- `npm run eject` - Eject CRA config (irreversible)
 
-### `npm start`
+## Data Source (Current)
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+The UI currently renders with local mock data from `src/mockData.js`.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+If you later connect real parsing/matching APIs, this is the main file to replace with backend-driven data fetching.
 
-### `npm test`
+## Git and Push Guidance
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+This repository now includes a practical `.gitignore` so only source and config files are pushed.
 
-### `npm run build`
+Ignored items include:
+- dependencies (`node_modules/`)
+- build output (`build/`)
+- local env files (`.env*`, except `.env.example`)
+- logs and caches
+- local editor/system files
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## Future Improvements
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+- Connect real PDF parsing for mentor/mentee profiles
+- Add API-backed ranking and recommendation logic
+- Persist chat history and match sessions
+- Add authentication and user dashboard
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## License
 
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+Add your preferred license here (for example, MIT).
